@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.1a8](https://github.com/TigreGotico/hivemind-ma-player/tree/0.1.1a8) (2026-11-28)
+
+[Full Changelog](https://github.com/TigreGotico/hivemind-ma-player/compare/0.1.1a7...0.1.1a8)
+
+**Merged pull requests:**
+
+- ci: add the informational docs standard check [\#13](https://github.com/TigreGotico/hivemind-ma-player/pull/13) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.1a7](https://github.com/TigreGotico/hivemind-ma-player/tree/0.1.1a7) (2026-09-04)
+
+[Full Changelog](https://github.com/TigreGotico/hivemind-ma-player/compare/0.1.1a6...0.1.1a7)
+
 ## [0.1.1a6](https://github.com/TigreGotico/hivemind-ma-player/tree/0.1.1a6) (2026-09-03)
 
 [Full Changelog](https://github.com/TigreGotico/hivemind-ma-player/compare/0.1.1a5...0.1.1a6)
